@@ -1,0 +1,108 @@
+body {
+    font-family: 'Georgia', serif; /* A more traditional, earthy font */
+    background-color: #ad9d9d; /* Light, paper-like background */
+    background-image: url('market.jpg'); /* Wood grain texture for a natural feel */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #050505; /* Dark brown text color */
+}
+
+
+
+h2 {
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+    color: #121212; /* Olive green heading */
+    font-family: 'Comic Sans MS', cursive, sans-serif; /* Fun, hand-written style font */
+}
+
+.login-container {
+    background-color: rgba(229, 229, 211, 0.9); /* Slightly transparent background for readability */
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(75, 56, 50, 0.3); /* Increased shadow for better contrast */
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    box-sizing: border-box;
+    border: 3px solid #101010; /* Dark green border */
+}
+
+h2 {
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+    color: #131313; /* Olive green heading */
+    font-family: 'Comic Sans MS', cursive, sans-serif; /* Fun, hand-written style font */
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 0.9rem;
+    border: 2px solid #111111; /* Soft green border */
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+
+.input-group input:focus {
+    background-image: url('leaf-pattern.png');
+    outline: none;
+    border-color: #202020; /* Olive green focus color */
+    box-shadow: 0 0 5px rgba(107, 142, 35, 0.5);
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.remember-me input[type="checkbox"] {
+    margin-right: 0.5rem;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 1rem;
+    background-color: #151514; /* Olive green button */
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.login-btn:hover {
+    background-color: #121211; /* Darker green on hover */
+    transform: translateY(-2px);
+}
+
+.signup-link {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #1b1b1b; /* Dark brown text color */
+}
+
+.signup-link a {
+    color: #191919; /* Dark brown link color */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.signup-link a:hover {
+    color: #161615; /* Olive green on hover */
+    text-decoration: underline;
+}
